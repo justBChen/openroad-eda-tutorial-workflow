@@ -1,0 +1,10 @@
+{
+  "workflow": "sync-tutorial",
+  "status": "idle",
+  "phase": "idle",
+  "openroad_sha": "",
+  "orfs_sha": "",
+  "impacted_chapters": [],
+  "updated_chapters": [],
+  "updated_at": ""
+}

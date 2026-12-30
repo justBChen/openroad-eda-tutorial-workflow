@@ -1,0 +1,24 @@
+{
+  "project_name": "openroad-eda-tutorial-workflow",
+  "repos": {
+    "openroad": {
+      "url": "https://github.com/The-OpenROAD-Project/OpenROAD.git",
+      "branch": "master",
+      "path": "workspace/repos/OpenROAD",
+      "shallow": true
+    },
+    "orfs": {
+      "url": "https://github.com/The-OpenROAD-Project/OpenROAD-flow-scripts.git",
+      "branch": "master",
+      "path": "workspace/repos/OpenROAD-flow-scripts",
+      "shallow": true
+    }
+  },
+  "tutorial": {
+    "url": "",
+    "branch": "main",
+    "path": "workspace/output/openroad-eda-tutorial"
+  },
+  "state_dir": "workspace/state",
+  "meta_file": ".tutorial-sync-meta.json"
+}

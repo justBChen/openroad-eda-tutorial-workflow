@@ -1,0 +1,8 @@
+[submodule "workspace/repos/OpenROAD"]
+	path = workspace/repos/OpenROAD
+	url = https://github.com/The-OpenROAD-Project/OpenROAD.git
+	branch = master
+[submodule "workspace/repos/OpenROAD-flow-scripts"]
+	path = workspace/repos/OpenROAD-flow-scripts
+	url = https://github.com/The-OpenROAD-Project/OpenROAD-flow-scripts.git
+	branch = master

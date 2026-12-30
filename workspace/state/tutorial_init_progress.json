@@ -1,0 +1,10 @@
+{
+  "workflow": "run-tutorial",
+  "status": "not_started",
+  "phase": "prep",
+  "openroad_sha": "",
+  "orfs_sha": "",
+  "completed_chapters": [],
+  "pending_chapters": [],
+  "updated_at": ""
+}
