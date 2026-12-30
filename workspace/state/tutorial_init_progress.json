@@ -1,10 +1,42 @@
 {
   "workflow": "run-tutorial",
-  "status": "not_started",
-  "phase": "prep",
-  "openroad_sha": "",
-  "orfs_sha": "",
-  "completed_chapters": [],
+  "status": "completed",
+  "phase": "done",
+  "openroad_sha": "aa1e171babba08b472ce970494cf2b23c9fb791a",
+  "orfs_sha": "e6d1da77a540ea5a06ab35155dd2dccda34c57bf",
+  "completed_chapters": [
+    "00-导读与全局地图/01-写给C++程序员的EDA入门指南.md",
+    "01-零基础电学与芯片常识/01-芯片里的电到底在干嘛.md",
+    "00-导读与全局地图/02-OpenROAD与ORFS两个仓库的分工.md",
+    "01-零基础电学与芯片常识/02-晶体管怎么变成0和1的逻辑门.md",
+    "01-零基础电学与芯片常识/03-为什么芯片需要时钟节拍.md",
+    "01-零基础电学与芯片常识/04-一块芯片从代码到光刻图纸要走几步.md",
+    "02-EDA核心文件格式与数据接口/01-工艺库与标准单元文件-LEF与Liberty.md",
+    "02-EDA核心文件格式与数据接口/02-网表与约束文件-Verilog与SDC.md",
+    "02-EDA核心文件格式与数据接口/03-版图与寄生参数文件-DEF-ODB-SPEF-GDSII.md",
+    "03-先跑通全流程-ORFS实战拆解/01-ORFS目录结构与Makefile调度机制.md",
+    "03-先跑通全流程-ORFS实战拆解/02-六个阶段一步步干了什么.md",
+    "03-先跑通全流程-ORFS实战拆解/03-用OpenROAD-GUI看懂芯片版图.md",
+    "04-OpenROAD架构与C++工程骨架/01-OpenROAD源码地图与构建体系.md",
+    "04-OpenROAD架构与C++工程骨架/02-Tcl命令怎么调到C++函数.md",
+    "04-OpenROAD架构与C++工程骨架/03-核心数据库OpenDB内存模型详解.md",
+    "05-物理设计核心引擎源码拆解/01-布图规划与电源网络-ifp-mpl-pdn-tap.md",
+    "05-物理设计核心引擎源码拆解/02-全局布局与合法化-gpl与dpl.md",
+    "05-物理设计核心引擎源码拆解/03-静态时序分析与时序修复-sta与rsz.md",
+    "05-物理设计核心引擎源码拆解/04-时钟树综合-cts.md",
+    "05-物理设计核心引擎源码拆解/05-全局布线与详细布线-grt-drt-ant.md",
+    "05-物理设计核心引擎源码拆解/06-寄生提取与签核收尾-rcx与fin.md",
+    "06-从看懂到动手开发EDA/01-本地调试OpenROAD与阅读单元测试.md",
+    "06-从看懂到动手开发EDA/02-基于OpenDB编写自己的分析小工具.md",
+    "06-从看懂到动手开发EDA/03-排查流程报错的工程套路.md",
+    "99-术语与源码速查/01-大白话到EDA术语与源码位置对照表.md"
+  ],
   "pending_chapters": [],
-  "updated_at": ""
+  "readme_done": true,
+  "notes_plan": {
+    "batch1": ["openroad-core.md", "odb.md", "orfs-flow.md"],
+    "batch2": ["floorplan-pdn.md", "placement.md", "timing.md", "gui.md"],
+    "batch3": ["cts.md", "routing.md", "extraction-final.md"]
+  },
+  "updated_at": "2026-12-30T17:36:40Z"
 }
